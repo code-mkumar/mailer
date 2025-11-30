@@ -22,8 +22,8 @@ app.post('/send-email', (req, res) => {
   const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
-      user: 'bathranpro@gmail.com',
-      pass: 'jrut ikvu oshd kduv', // Replace with app-specific password
+      user: 'sopnan500@gmail.com',
+      pass: 'salkzgccfjqykude', // Replace with app-specific password
     },
     tls: {
       rejectUnauthorized: false,
@@ -31,7 +31,7 @@ app.post('/send-email', (req, res) => {
   });
 
   const mailOptions = {
-    from: `From ${name} <bathranpro@gmail.com>`,
+    from: `From ${name} <sopnan500@gmail.com>`,
     to: recipient,
     subject: subject,
     text: message,
